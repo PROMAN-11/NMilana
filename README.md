@@ -1,24 +1,80 @@
-# NMilana — technical typefaces
+# NMilana_dR / NMilana_dE
 
-The exact font family names are **NMilana_dR** and **NMilana_dE**.
+Чертёжные шрифты TrueType для AutoCAD, Word и других программ.
+Автор: **Roman Potrimba**. Шрифты созданы на основе Open Sans.
 
-Author / modified font design: Roman Potrimba (2026).
-Derived from Open Sans. Original font authors: The Open Sans Project Authors.
-License: SIL Open Font License 1.1 (see OFL.txt).
+| Шрифт | Строчные буквы |
+|---|---|
+| **NMilana_dR** | малые прописные (строчные в виде уменьшенных прописных) |
+| **NMilana_dE** | собственные строчные буквы с выносными элементами |
 
-## The two styles
-- **NMilana_dR**: engineering lettering with small-cap-style lowercase forms.
-- **NMilana_dE**: engineering lettering with distinct lowercase forms.
+Прописные буквы, цифры и знаки в обоих шрифтах одинаковые.
 
-Both contain Latin and Cyrillic letters, numbers, mathematical and technical symbols and additional accented characters (1011 glyphs and 960 encoded Unicode positions in each file). Designed with CAD and technical documentation in mind. The two fonts are separate regular families, not bold/italic styles.
+## Характеристики
 
-## Install
-Windows: right-click the TTF file and select Install (or Install for all users). Restart Word/AutoCAD if necessary. Select NMilana_dR or NMilana_dE in the font list.
+- Знаков в каждом шрифте: **1034**
+- Кодов Unicode: **984**
+- Латиница, кириллица (включая языки народов России и СНГ), греческий, вьетнамские буквы
+- Высота прописных 1462 единицы, толщина штриха 140 единиц (≈ 0,1 высоты прописной)
+- Цифры одинаковой ширины (удобно для таблиц и размеров)
+- Ноль с диагональю, легко отличается от буквы О
+- Без кернинга — одинаковые промежутки между всеми буквами
 
-## Notes
-- These fonts are intended for technical text and CAD use. Verify exact rendering, symbols and sizes in your own drawing/printing workflow.
-- CAD compatibility and print output vary by application and device. This package is not a certified standards-compliant font and not a guaranteed drop-in replacement for Open Sans.
-- These are modified font designs based on Open Sans, not official Open Sans releases.
-- To comply with the OFL, keep the original and added copyright notices and the OFL license when redistributing these TTF files. These font files are licensed under OFL 1.1 and cannot be relicensed as proprietary fonts.
+## Что нового в версии 2.11
 
-Release: 2.10 (as recorded in the supplied font metadata)
+**Добавлено 24 знака:**
+
+- валюты: ₩ ₭ ₮ ₱ ₴ ₸ ₹ ₺ ₿
+- ℉ (градусы Фаренгейта), ‱ (на десять тысяч)
+- стрелки ↖ ↘ ↙ и длинные стрелки ⟵ ⟶ ⟷
+- математические знаки ∼ ∙ ⋯ ∘ ✕
+- латинская шва Ə ə
+
+**Переработаны знаки** (без изменения букв и цифр):
+
+- : ; ~ ¢ ¥ § ® × ‡ ′ ″ ₧ ℄ ℠ ⅊ ◊ ҂
+- открывающие кавычки ‘ “ теперь отличаются от закрывающих ’ ”
+- ℮ и ₛ приведены к общей толщине штриха
+
+## Установка и обновление
+
+1. Удалите старую версию NMilana из Windows (Параметры → Персонализация → Шрифты).
+2. Установите новые файлы `NMilana_dR.ttf` и `NMilana_dE.ttf` (правый щелчок → «Установить для всех пользователей»).
+3. Перезапустите AutoCAD и Word.
+
+## Лицензия
+
+Шрифты распространяются по лицензии **SIL Open Font License 1.1** — их можно свободно использовать, изменять и распространять. Полный текст лицензии — в файле `OFL.txt`.
+
+Copyright 2020 The Open Sans Project Authors (https://github.com/googlefonts/opensans).
+Copyright 2026 Roman Potrimba.
+
+---
+
+# NMilana_dR / NMilana_dE (English)
+
+TrueType drafting fonts for AutoCAD, Word and other applications.
+Author: **Roman Potrimba**. Based on Open Sans.
+
+- **NMilana_dR** — lowercase as small capitals
+- **NMilana_dE** — true lowercase letters
+
+Capitals, digits and symbols are identical in both fonts.
+
+- **1034** glyphs, **984** Unicode code points per font
+- Latin, Cyrillic, Greek, Vietnamese
+- Tabular digits, slashed zero, no kerning
+
+### What's new in 2.11
+
+- **24 new characters:** ₩ ₭ ₮ ₱ ₴ ₸ ₹ ₺ ₿ ℉ ‱ ↖ ↘ ↙ ⟵ ⟶ ⟷ ∼ ∙ ⋯ ∘ ✕ Ə ə
+- **Redesigned symbols:** : ; ~ ¢ ¥ § ® × ‡ ′ ″ ₧ ℄ ℠ ⅊ ◊ ҂ ‘ “ ℮ ₛ
+- Letters and digits are unchanged
+
+### Updating
+
+Uninstall the previous NMilana fonts from Windows, install the new files, then restart AutoCAD and Word.
+
+### License
+
+SIL Open Font License 1.1 — see `OFL.txt`.
